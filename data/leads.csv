@@ -1,0 +1,11 @@
+name,title,company,person_location,company_hq,funding_stage,publication_topic,publication_year,uses_invitro
+Dr John Smith,Director of Toxicology,ABC Biotech,Boston,Cambridge MA,Series B,Drug Induced Liver Injury,2024,Yes
+Dr Emily Chen,Head of Safety Assessment,NeoPharma,Basel,Basel,Series A,Hepatic Toxicity Models,2023,Yes
+Jane Doe,Junior Scientist,StartupX,Texas,San Diego,Seed,Cell Culture Methods,2021,No
+Dr Michael Brown,VP Preclinical Safety,OncoNova,Bay Area,Bay Area,Series B,Liver Safety Biomarkers,2024,Yes
+Dr Sarah Patel,Principal Scientist,TheraGen,London,UK Golden Triangle,Private,3D Cell Culture for Toxicology,2023,Yes
+Dr Andreas Müller,Director of Investigative Toxicology,BioHelix,Munich,Basel,Series A,Drug Metabolism and Liver Injury,2024,Yes
+Dr Laura Martinez,Senior Toxicologist,HepatoTech,San Diego,San Diego,Series C,In Vitro Hepatic Models,2022,Yes
+Dr Kevin Lee,Scientist,EarlyBio,Toronto,Toronto,Pre-Seed,Toxicology Screening,2021,No
+Dr Priya Nair,Head of Translational Safety,GenovaBio,Cambridge MA,Cambridge MA,Series B,Drug Induced Liver Injury,2024,Yes
+Dr Robert Wilson,Director of Safety Pharmacology,CardioLife,Boston,Boston,IPO,Organ-on-Chip Liver Models,2023,Yes
